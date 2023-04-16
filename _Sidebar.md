@@ -1,1 +1,3 @@
-sidebar
+Introduce
+Advanced UI
+Advanced Click
